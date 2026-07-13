@@ -1,0 +1,6 @@
+{
+  "name": "Glowora Studio",
+  "description": "Tu atelier de maquillaje de alta gama y asesor de belleza personalizado impulsado por Inteligencia Artificial de Google Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
